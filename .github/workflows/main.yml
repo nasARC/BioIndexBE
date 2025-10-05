@@ -17,7 +17,7 @@ on:
       - 'data_embedding/**'
   # This creates an environment variable called `IMAGE_NAME ` with the value `ghtoken_product_demo`.
 env:
-  IMAGE_NAME: bioindex
+  IMAGE_NAME: bioindexBE
 #
 jobs:
   # This pushes the image to GitHub Packages.
