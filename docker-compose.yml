@@ -1,0 +1,10 @@
+services:
+  app:
+    image: ghcr.io/nasarc/bioindex:master
+    container_name: bioindex-app
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+
+
+

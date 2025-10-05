@@ -1,0 +1,26 @@
+[project]
+name = "bioindex"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Your Name",email = "you@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13, <4.0"
+dependencies = [
+    "fastapi[standard] (>=0.118.0,<0.119.0)",
+    "langchain[openai] (>=0.3.27,<0.4.0)",
+    "qdrant-client (>=1.15.1,<2.0.0)",
+    "langchain-openai (>=0.3.34,<0.4.0)",
+    "python-dotenv (>=1.1.1,<2.0.0)",
+    "pydantic (>=2.11.9,<3.0.0)",
+    "cairosvg (>=2.8.2,<3.0.0)",
+    "anthropic (>=0.69.0,<0.70.0)",
+    "openai-agents (>=0.3.3,<0.4.0)",
+    "metapub (>=0.6.4,<0.7.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
